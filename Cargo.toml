@@ -1,0 +1,9 @@
+[package]
+name = "fused-compute-kernels"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.101"
+datafusion = "52.1.0"
+tokio = { version = "1.49.0", features = ["full"] }
